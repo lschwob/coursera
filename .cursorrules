@@ -1,0 +1,29 @@
+# Coursera Platform MVP - Cursor Rules
+
+## Project Context
+This is a full-stack application for integrating Coursera content with scraping capabilities.
+
+## Tech Stack
+- Backend: FastAPI, Celery, Redis, Supabase
+- Frontend: Next.js 14, TypeScript, TailwindCSS
+- Database: PostgreSQL (Supabase)
+
+## Code Style
+- Backend: Black + isort formatting, type hints required
+- Frontend: ESLint + Prettier, TypeScript strict mode
+- Follow existing patterns in the codebase
+
+## Important Files
+- Backend API: `backend/main.py`
+- Frontend entry: `frontend/app/layout.tsx`
+- Database schema: `supabase/migrations/001_initial_schema.sql`
+
+## Testing
+- Backend tests: `backend/tests/`
+- Frontend tests: Jest + Playwright
+
+## Security
+- Always use RLS policies
+- Encrypt sensitive data (CAUTH tokens)
+- Validate user input
+- Use environment variables for secrets
